@@ -18,9 +18,7 @@
 ---
 
 ## 📸 Screenshots
-<img width="1864" height="965" alt="screencapture-file-C-Users-Sameer-OneDrive-Documents-ALL-MY-PROJECTS-GITHUB-PUSHED-ALL-PROJECTS-SORCE-CODES-e2e-dist-index-html-2026-12-12-17_47_03" src="https://github.com/user-attachments/assets/660adeca-8cfa-412b-890e-1ff8cb8c7207" />
-<img width="1864" height="972" alt="screencapture-file-C-Users-Sameer-OneDrive-Documents-ALL-MY-PROJECTS-GITHUB-PUSHED-ALL-PROJECTS-SORCE-CODES-e2e-dist-index-html-2026-12-12-17_51_55" src="https://github.com/user-attachments/assets/89003253-95fc-4b61-8486-4d7bcd8f5e1a" />
-
+<img width="1864" height="965" alt="screencapture-file-C-Users-Sameer-OneDrive-Documents-ALL-MY-PROJECTS-ALL-GITHUB-PUBLIUSH-e2e-index-html-2026-12-12-18_33_06" src="https://github.com/user-attachments/assets/fad60082-6e1a-4de6-ac5a-8c71e9ae56b1" />
 ## ✨ About
 
 Vanish is a privacy-focused messenger that runs in your browser. Messages travel directly between devices over WebRTC, are never stored on a message server, and are kept in memory only. Close the app and the conversation is gone.
